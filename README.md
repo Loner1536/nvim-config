@@ -41,26 +41,26 @@ git clone git@github.com:Loner1536/nvim-config.git ~/.config/nvim
 
 ### Windows (PowerShell)
 
-Native Windows uses `%LOCALAPPDATA%\\nvim`, exposed in PowerShell as `$env:LOCALAPPDATA\\nvim`:
+Native Windows uses `%LOCALAPPDATA%\nvim`, exposed in PowerShell as `$env:LOCALAPPDATA\nvim`:
 
 ```powershell
-if (Test-Path "$env:LOCALAPPDATA\\nvim") {
-    Move-Item "$env:LOCALAPPDATA\\nvim" "$env:LOCALAPPDATA\\nvim.bak"
+if (Test-Path "$env:LOCALAPPDATA\nvim") {
+    Move-Item "$env:LOCALAPPDATA\nvim" "$env:LOCALAPPDATA\nvim.bak"
 }
-git clone git@github.com:Loner1536/nvim-config.git "$env:LOCALAPPDATA\\nvim"
+git clone git@github.com:Loner1536/nvim-config.git "$env:LOCALAPPDATA\nvim"
 ```
 
 If SSH is not configured on Windows, use the HTTPS clone URL instead:
 
 ```powershell
-git clone https://github.com/Loner1536/nvim-config.git "$env:LOCALAPPDATA\\nvim"
+git clone https://github.com/Loner1536/nvim-config.git "$env:LOCALAPPDATA\nvim"
 ```
 
 ### Windows (Command Prompt)
 
 ```bat
-if exist "%LOCALAPPDATA%\\nvim" move "%LOCALAPPDATA%\\nvim" "%LOCALAPPDATA%\\nvim.bak"
-git clone git@github.com:Loner1536/nvim-config.git "%LOCALAPPDATA%\\nvim"
+if exist "%LOCALAPPDATA%\nvim" move "%LOCALAPPDATA%\nvim" "%LOCALAPPDATA%\nvim.bak"
+git clone git@github.com:Loner1536/nvim-config.git "%LOCALAPPDATA%\nvim"
 ```
 
 ### WSL
